@@ -42,7 +42,7 @@ public class PaperAnalysisTask implements Callable<PaperAnalysisTask.Result> {
                     .timeout(30000)
                     .get();
 
-            String fullText = doc.body().text().toLowerCase();
+            String fullText = doc.body().text().toLowerCase(); 
 
             if (type.equals("CRIME")) {
                 // TASK A: Feature Extraction

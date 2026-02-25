@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crime Data Analyzer – Web GUI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Crime Data Analyzer</h1>
+      <p class="subtitle">
+        Enter a keyword. It will be searched across the predefined URLs from the backend.
+      </p>
+    </header>
+
+    <section class="search-section">
+      <div class="search-controls">
+        <input
+          id="query-input"
+          class="text-input"
+          type="text"
+          placeholder="Type a keyword (e.g. crime, police, arrest)"
+        />
+        <button id="search-button" class="primary-btn">Search & Analyze</button>
+      </div>
+      <p class="hint">
+        The app uses the same list of URLs defined in the Java backend and searches them for your keyword.
+      </p>
+      <div id="status" class="status"></div>
+    </section>
+
+    <main class="results-layout">
+      <section class="panel">
+        <h2 class="panel-title">Extracted Data</h2>
+        <div id="results" class="results-list empty">
+          <p class="placeholder">No analysis yet. Run a search to see results.</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">Page Preview (first part of article)</h2>
+        <div id="preview" class="preview"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
